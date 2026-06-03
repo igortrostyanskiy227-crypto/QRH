@@ -1,0 +1,31 @@
+:root {
+  --bg: #1A1F2E;
+  --panel: #1E2436;
+  --panel-2: #242B3D;
+  --text: #E6EDF3;
+  --text-2: #9BA7B4;
+  --accent: #2D78FF;
+  --danger: #FF3B30;
+  --caution: #FFB020;
+  --success: #31C95A;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-2: rgba(255, 255, 255, 0.12);
+  --radius: 8px;
+  --font: 'Inter', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+}
